@@ -4,4 +4,4 @@
 
 A deterministic one-liner about weaponizing the home Wi-Fi login as a memory test only to lose to cellular data.
 
-Competition link: https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078
+Competition: [Wi-Fi Password Punchline Sprint](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
